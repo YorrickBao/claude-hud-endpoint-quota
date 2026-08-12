@@ -16,7 +16,7 @@ INSTALL_NAME="claude-hud-endpoint-quota"
 # ----- resolve -----
 CFG="${CLAUDE_CONFIG_DIR:-$HOME/.claude}"
 DEST="$CFG/$INSTALL_NAME"
-SCRIPT_DIR="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" 2>/dev/null && pwd)"
+SCRIPT_DIR="$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]:-$0}")" 2>/dev/null && pwd)"
 
 say() { printf '%s\n' "$*"; }
 err() { printf '\033[31merror:\033[0m %s\n' "$*" >&2; }
