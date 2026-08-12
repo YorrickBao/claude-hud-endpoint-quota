@@ -8,7 +8,7 @@
 |---|---|---|
 | 智谱 AI | `z.ai` / `*.z.ai` / `bigmodel.cn` / `*.bigmodel.cn` | 各额度维度占用百分比(5h / 1w / mcp 等) |
 | DeepSeek | `api.deepseek.com` | 账户余额(¥ / $) |
-| kiro-api | `127.0.0.1:17890` / `localhost:17890` | 账号池已用 / 总额(+ 超额封顶) |
+| [kiro-api](https://github.com/YorrickBao/kiro-anthropic) | `127.0.0.1:17890` / `localhost:17890` | 账号池已用 / 总额(+ 超额封顶) |
 
 端点不匹配以上任意一种时,只显示端点、不显示额度(不报错)。
 
@@ -30,7 +30,7 @@ export ANTHROPIC_AUTH_TOKEN=<你的 z.ai token>
 export ANTHROPIC_BASE_URL=https://api.deepseek.com
 export ANTHROPIC_AUTH_TOKEN=<你的 deepseek key>
 
-# kiro-api(本地代理,默认端口 17890)
+# kiro-api(本地代理,默认端口 17890)— https://github.com/YorrickBao/kiro-anthropic
 export ANTHROPIC_BASE_URL=http://127.0.0.1:17890
 export ANTHROPIC_AUTH_TOKEN=<kiro api key>
 export ANTHROPIC_MODEL=<模型名>          # kiro-api 额度查询需要
