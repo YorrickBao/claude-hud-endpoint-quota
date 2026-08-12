@@ -41,7 +41,7 @@ export ANTHROPIC_MODEL=<模型名>          # kiro-api 额度查询需要
 **方式一:克隆仓库**
 
 ```sh
-git clone https://github.com/<owner>/claude-hud-endpoint-quota.git
+git clone https://github.com/YorrickBao/claude-hud-endpoint-quota.git
 cd claude-hud-endpoint-quota
 ./install.sh
 ```
@@ -49,7 +49,7 @@ cd claude-hud-endpoint-quota
 **方式二:一行命令**
 
 ```sh
-curl -fsSL https://github.com/<owner>/claude-hud-endpoint-quota/raw/main/install.sh | bash
+curl -fsSL https://github.com/YorrickBao/claude-hud-endpoint-quota/raw/main/install.sh | bash
 ```
 
 安装会:

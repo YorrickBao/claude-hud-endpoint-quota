@@ -10,7 +10,7 @@
 set -euo pipefail
 
 # ----- config (fill GH_REPO after pushing to GitHub) -----
-GH_REPO="OWNER/claude-hud-endpoint-quota"
+GH_REPO="YorrickBao/claude-hud-endpoint-quota"
 INSTALL_NAME="claude-hud-endpoint-quota"
 
 # ----- resolve -----
